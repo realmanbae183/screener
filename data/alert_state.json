@@ -1,632 +1,583 @@
 {
  "tickers": {
-  "TER": {
-   "price": 236.6,
-   "score": 17.0,
-   "fin_score": 87.3,
+  "TPL": {
+   "price": 274.82,
+   "score": 11.5,
+   "fin_score": 90.0,
    "grade": "A",
    "rung_prices": [
-    236.6,
-    204.78,
-    191.94,
-    147.27
+    274.82,
+    251.4,
+    219.87
    ],
-   "invalidation": 129.6,
-   "reached": []
-  },
-  "APP": {
-   "price": 408.9,
-   "score": 12.3,
-   "fin_score": 81.6,
-   "grade": "A",
-   "rung_prices": [
-    408.9,
-    361.6,
-    336.59,
-    314.29
-   ],
-   "invalidation": 276.58,
-   "reached": []
-  },
-  "TT": {
-   "price": 412.87,
-   "score": 13.6,
-   "fin_score": 73.7,
-   "grade": "A",
-   "rung_prices": [
-    412.87,
-    386.29,
-    355.89
-   ],
-   "invalidation": 313.18,
-   "reached": []
-  },
-  "CVS": {
-   "price": 82.55,
-   "score": 13.0,
-   "fin_score": 61.4,
-   "grade": "A",
-   "rung_prices": [
-    82.55,
-    79.65,
-    76.81,
-    71.07
-   ],
-   "invalidation": 62.54,
-   "reached": []
-  },
-  "SYY": {
-   "price": 81.38,
-   "score": 13.8,
-   "fin_score": 50.4,
-   "grade": "A",
-   "rung_prices": [
-    81.38,
-    79.71,
-    76.56,
-    73.7
-   ],
-   "invalidation": 64.86,
-   "reached": []
-  },
-  "META": {
-   "price": 633.47,
-   "score": 14.7,
-   "fin_score": 86.8,
-   "grade": "B",
-   "rung_prices": [
-    633.47,
-    607.22,
-    583.36,
-    538.6
-   ],
-   "invalidation": 473.97,
-   "reached": []
-  },
-  "GOOGL": {
-   "price": 295.16,
-   "score": 15.1,
-   "fin_score": 77.4,
-   "grade": "B",
-   "rung_prices": [
-    295.16,
-    270.45,
-    245.75
-   ],
-   "invalidation": 216.26,
-   "reached": []
-  },
-  "FTNT": {
-   "price": 144.42,
-   "score": 13.1,
-   "fin_score": 73.5,
-   "grade": "B",
-   "rung_prices": [
-    144.42,
-    135.08,
-    129.7,
-    114.98
-   ],
-   "invalidation": 101.18,
-   "reached": []
-  },
-  "INTC": {
-   "price": 59.2,
-   "score": 16.6,
-   "fin_score": 71.2,
-   "grade": "B",
-   "rung_prices": [
-    59.2,
-    51.28,
-    48.85,
-    38.51
-   ],
-   "invalidation": 33.89,
-   "reached": []
-  },
-  "ZBRA": {
-   "price": 329.66,
-   "score": 12.1,
-   "fin_score": 70.3,
-   "grade": "B",
-   "rung_prices": [
-    329.66,
-    320.68,
-    302.13,
-    287.75
-   ],
-   "invalidation": 253.22,
-   "reached": []
-  },
-  "CAT": {
-   "price": 572.28,
-   "score": 16.0,
-   "fin_score": 65.0,
-   "grade": "B",
-   "rung_prices": [
-    572.28,
-    515.25,
-    458.22
-   ],
-   "invalidation": 403.23,
-   "reached": []
-  },
-  "DDOG": {
-   "price": 170.86,
-   "score": 12.7,
-   "fin_score": 61.3,
-   "grade": "B",
-   "rung_prices": [
-    170.86,
-    157.37,
-    145.61,
-    120.37
-   ],
-   "invalidation": 105.93,
-   "reached": []
-  },
-  "IBKR": {
-   "price": 79.05,
-   "score": 12.6,
-   "fin_score": 59.2,
-   "grade": "B",
-   "rung_prices": [
-    79.05,
-    76.95,
-    71.94,
-    64.83
-   ],
-   "invalidation": 57.05,
-   "reached": []
-  },
-  "IP": {
-   "price": 33.4,
-   "score": 13.4,
-   "fin_score": 52.9,
-   "grade": "B",
-   "rung_prices": [
-    33.4,
-    32.65,
-    30.31,
-    28.62
-   ],
-   "invalidation": 25.19,
+   "invalidation": 193.49,
    "reached": []
   },
   "FCX": {
-   "price": 50.71,
-   "score": 12.0,
-   "fin_score": null,
-   "grade": null,
+   "price": 52.88,
+   "score": 12.2,
+   "fin_score": 87.9,
+   "grade": "A",
    "rung_prices": [
-    50.71,
-    45.99,
-    38.59
+    52.88,
+    47.15,
+    41.42
    ],
-   "invalidation": 33.96,
+   "invalidation": 36.45,
    "reached": []
   },
-  "TPL": {
-   "price": 267.52,
-   "score": 11.5,
-   "fin_score": null,
-   "grade": null,
+  "TER": {
+   "price": 244.7,
+   "score": 17.0,
+   "fin_score": 87.0,
+   "grade": "A",
    "rung_prices": [
-    267.52,
-    251.4,
-    238.32,
-    209.12
+    244.7,
+    204.78,
+    160.44
    ],
-   "invalidation": 184.03,
+   "invalidation": 141.19,
    "reached": []
   },
-  "CHTR": {
-   "price": 150.23,
+  "APP": {
+   "price": 423.91,
+   "score": 12.4,
+   "fin_score": 81.4,
+   "grade": "A",
+   "rung_prices": [
+    423.91,
+    403.87,
+    376.95,
+    336.59
+   ],
+   "invalidation": 296.2,
+   "reached": []
+  },
+  "GNRC": {
+   "price": 230.9,
    "score": 11.5,
+   "fin_score": 78.6,
+   "grade": "A",
+   "rung_prices": [
+    230.9,
+    220.45,
+    206.24,
+    198.7
+   ],
+   "invalidation": 174.86,
+   "reached": []
+  },
+  "TT": {
+   "price": 424.51,
+   "score": 14.2,
+   "fin_score": 73.5,
+   "grade": "A",
+   "rung_prices": [
+    424.51,
+    411.11,
+    396.65,
+    368.79
+   ],
+   "invalidation": 324.54,
+   "reached": []
+  },
+  "SYY": {
+   "price": 81.79,
+   "score": 13.6,
+   "fin_score": 50.3,
+   "grade": "A",
+   "rung_prices": [
+    81.79,
+    79.64,
+    76.56,
+    72.94
+   ],
+   "invalidation": 64.19,
+   "reached": []
+  },
+  "META": {
+   "price": 644.66,
+   "score": 15.0,
+   "fin_score": 86.6,
+   "grade": "B",
+   "rung_prices": [
+    644.66,
+    626.68,
+    596.12,
+    547.59
+   ],
+   "invalidation": 481.88,
+   "reached": []
+  },
+  "FTNT": {
+   "price": 144.85,
+   "score": 13.2,
+   "fin_score": 73.5,
+   "grade": "B",
+   "rung_prices": [
+    144.85,
+    135.08,
+    118.84
+   ],
+   "invalidation": 104.58,
+   "reached": []
+  },
+  "INTC": {
+   "price": 60.22,
+   "score": 16.6,
+   "fin_score": 70.9,
+   "grade": "B",
+   "rung_prices": [
+    60.22,
+    51.28,
+    40.29
+   ],
+   "invalidation": 35.46,
+   "reached": []
+  },
+  "ZBRA": {
+   "price": 333.26,
+   "score": 12.3,
+   "fin_score": 70.1,
+   "grade": "B",
+   "rung_prices": [
+    333.26,
+    320.68,
+    306.79,
+    288.45
+   ],
+   "invalidation": 253.84,
+   "reached": []
+  },
+  "CAT": {
+   "price": 594.83,
+   "score": 15.9,
+   "fin_score": 64.7,
+   "grade": "B",
+   "rung_prices": [
+    594.83,
+    540.6,
+    510.45,
+    486.38
+   ],
+   "invalidation": 428.01,
+   "reached": []
+  },
+  "DDOG": {
+   "price": 183.77,
+   "score": 12.8,
+   "fin_score": 61.3,
+   "grade": "B",
+   "rung_prices": [
+    183.77,
+    158.85,
+    133.93
+   ],
+   "invalidation": 117.86,
+   "reached": []
+  },
+  "IBKR": {
+   "price": 77.2,
+   "score": 12.2,
+   "fin_score": 59.7,
+   "grade": "B",
+   "rung_prices": [
+    77.2,
+    71.19,
+    62.4
+   ],
+   "invalidation": 54.91,
+   "reached": []
+  },
+  "WFC": {
+   "price": 82.66,
+   "score": 11.4,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    150.23,
-    135.45,
-    120.68,
-    102.18
+    82.66,
+    81.34,
+    77.67,
+    74.61
    ],
-   "invalidation": 89.92,
+   "invalidation": 65.66,
+   "reached": []
+  },
+  "PH": {
+   "price": 956.25,
+   "score": 11.4,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    956.25,
+    914.63,
+    840.66
+   ],
+   "invalidation": 739.78,
+   "reached": []
+  },
+  "FFIV": {
+   "price": 331.95,
+   "score": 11.4,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    331.95,
+    304.34,
+    276.72
+   ],
+   "invalidation": 243.51,
    "reached": []
   },
   "ADBE": {
-   "price": 226.43,
-   "score": 11.5,
+   "price": 221.83,
+   "score": 11.4,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    226.43,
-    209.18,
+    221.83,
+    205.71,
     193.41
    ],
    "invalidation": 170.2,
    "reached": []
   },
-  "FFIV": {
-   "price": 328.64,
-   "score": 11.4,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    328.64,
-    303.99,
-    269.56
-   ],
-   "invalidation": 237.21,
-   "reached": []
-  },
   "MCHP": {
-   "price": 61.94,
+   "price": 62.09,
    "score": 11.3,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    61.94,
+    62.09,
     55.44,
-    45.83
+    46.49
    ],
-   "invalidation": 40.33,
-   "reached": []
-  },
-  "BAC": {
-   "price": 48.64,
-   "score": 11.2,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    48.64,
-    47.04,
-    43.92
-   ],
-   "invalidation": 38.65,
-   "reached": []
-  },
-  "PLTR": {
-   "price": 168.39,
-   "score": 11.2,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    168.39,
-    157.52,
-    149.57,
-    130.76
-   ],
-   "invalidation": 115.07,
+   "invalidation": 40.91,
    "reached": []
   },
   "IT": {
-   "price": 183.96,
+   "price": 185.45,
    "score": 11.2,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    183.96,
+    185.45,
     174.95,
-    168.45,
-    153.31
+    168.7,
+    153.81
    ],
-   "invalidation": 134.91,
+   "invalidation": 135.35,
    "reached": []
   },
-  "WFC": {
-   "price": 81.39,
+  "BAC": {
+   "price": 48.96,
    "score": 11.1,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    81.39,
-    77.67,
-    73.22
+    48.96,
+    47.04,
+    44.53
    ],
-   "invalidation": 64.43,
-   "reached": []
-  },
-  "GNRC": {
-   "price": 219.48,
-   "score": 11.1,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    219.48,
-    198.7,
-    172.33
-   ],
-   "invalidation": 151.65,
-   "reached": []
-  },
-  "CRM": {
-   "price": 193.56,
-   "score": 10.9,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    193.56,
-    176.58,
-    159.6,
-    149.86
-   ],
-   "invalidation": 131.88,
-   "reached": []
-  },
-  "GPC": {
-   "price": 122.79,
-   "score": 10.9,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    122.79,
-    117.97,
-    111.55,
-    102.41
-   ],
-   "invalidation": 90.12,
-   "reached": []
-  },
-  "OKE": {
-   "price": 87.9,
-   "score": 10.9,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    87.9,
-    83.35,
-    78.81
-   ],
-   "invalidation": 69.35,
-   "reached": []
-  },
-  "BMY": {
-   "price": 62.15,
-   "score": 10.8,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    62.15,
-    61.03,
-    58.71,
-    55.27
-   ],
-   "invalidation": 48.64,
-   "reached": []
-  },
-  "PH": {
-   "price": 930.88,
-   "score": 10.8,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    930.88,
-    914.63,
-    871.33,
-    821.65
-   ],
-   "invalidation": 723.05,
+   "invalidation": 39.19,
    "reached": []
   },
   "FIX": {
-   "price": 1153.02,
-   "score": 10.8,
+   "price": 1247.59,
+   "score": 11.1,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    1153.02,
-    987.78,
-    822.55
+    1247.59,
+    1200.45,
+    1089.71,
+    964.94
    ],
-   "invalidation": 723.84,
-   "reached": []
-  },
-  "F": {
-   "price": 12.31,
-   "score": 10.7,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    12.31,
-    11.6,
-    11.17
-   ],
-   "invalidation": 9.83,
-   "reached": []
-  },
-  "SW": {
-   "price": 43.24,
-   "score": 10.6,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    43.24,
-    41.22,
-    38.61,
-    36.54
-   ],
-   "invalidation": 32.16,
-   "reached": []
-  },
-  "USB": {
-   "price": 58.68,
-   "score": 10.6,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    58.68,
-    55.94,
-    53.2
-   ],
-   "invalidation": 46.82,
-   "reached": []
-  },
-  "BKR": {
-   "price": 47.89,
-   "score": 10.5,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    47.89,
-    44.81,
-    40.76
-   ],
-   "invalidation": 35.87,
+   "invalidation": 849.15,
    "reached": []
   },
   "AMZN": {
-   "price": 258.74,
-   "score": 10.5,
+   "price": 262.46,
+   "score": 11.0,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    258.74,
-    249.7,
-    238.28,
+    262.46,
+    257.03,
+    246.95,
     226.65
    ],
    "invalidation": 199.45,
    "reached": []
   },
-  "MKC": {
-   "price": 48.14,
-   "score": 10.4,
+  "CRM": {
+   "price": 193.1,
+   "score": 10.9,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    48.14,
-    44.76,
-    41.37
+    193.1,
+    177.15,
+    161.21,
+    149.86
    ],
-   "invalidation": 36.41,
+   "invalidation": 131.88,
+   "reached": []
+  },
+  "PLTR": {
+   "price": 182.53,
+   "score": 10.9,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    182.53,
+    176.27,
+    168.53,
+    157.52
+   ],
+   "invalidation": 138.62,
+   "reached": []
+  },
+  "BKR": {
+   "price": 49.43,
+   "score": 10.7,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    49.43,
+    46.02,
+    42.62
+   ],
+   "invalidation": 37.51,
+   "reached": []
+  },
+  "NTRS": {
+   "price": 172.9,
+   "score": 10.7,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    172.9,
+    168.27,
+    162.2,
+    156.19
+   ],
+   "invalidation": 137.45,
+   "reached": []
+  },
+  "MKC": {
+   "price": 48.83,
+   "score": 10.6,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    48.83,
+    45.66,
+    42.5
+   ],
+   "invalidation": 37.4,
+   "reached": []
+  },
+  "USB": {
+   "price": 58.7,
+   "score": 10.6,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    58.7,
+    56.06,
+    53.42
+   ],
+   "invalidation": 47.01,
    "reached": []
   },
   "TRMB": {
-   "price": 54.87,
-   "score": 10.4,
+   "price": 55.47,
+   "score": 10.5,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    54.87,
-    50.94,
-    48.87,
-    47.0
+    55.47,
+    51.83,
+    48.87
    ],
-   "invalidation": 41.36,
-   "reached": []
-  },
-  "WAB": {
-   "price": 293.12,
-   "score": 10.4,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    293.12,
-    287.39,
-    277.05,
-    254.68
-   ],
-   "invalidation": 224.12,
-   "reached": []
-  },
-  "UBER": {
-   "price": 65.84,
-   "score": 10.4,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    65.84,
-    63.47,
-    61.17,
-    56.5
-   ],
-   "invalidation": 49.72,
-   "reached": []
-  },
-  "TWLO": {
-   "price": 187.48,
-   "score": 10.4,
-   "fin_score": null,
-   "grade": null,
-   "rung_prices": [
-    187.48,
-    172.1,
-    161.97,
-    136.46
-   ],
-   "invalidation": 120.08,
+   "invalidation": 43.01,
    "reached": []
   },
   "ROK": {
-   "price": 395.68,
-   "score": 10.1,
+   "price": 403.73,
+   "score": 10.4,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    395.68,
-    364.93,
-    334.17
+    403.73,
+    390.1,
+    374.39,
+    345.04
    ],
-   "invalidation": 294.07,
+   "invalidation": 303.64,
+   "reached": []
+  },
+  "BMY": {
+   "price": 63.28,
+   "score": 10.3,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    63.28,
+    61.03,
+    56.56,
+    53.4
+   ],
+   "invalidation": 46.99,
+   "reached": []
+  },
+  "ADM": {
+   "price": 68.27,
+   "score": 10.3,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    68.27,
+    64.9,
+    60.47
+   ],
+   "invalidation": 53.21,
+   "reached": []
+  },
+  "BG": {
+   "price": 92.86,
+   "score": 10.3,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    92.86,
+    86.0,
+    79.13
+   ],
+   "invalidation": 69.63,
+   "reached": []
+  },
+  "TWLO": {
+   "price": 192.4,
+   "score": 10.3,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    192.4,
+    172.1,
+    145.5
+   ],
+   "invalidation": 128.04,
+   "reached": []
+  },
+  "UBER": {
+   "price": 66.07,
+   "score": 10.3,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    66.07,
+    63.47,
+    57.23
+   ],
+   "invalidation": 50.36,
    "reached": []
   },
   "IBM": {
-   "price": 245.24,
-   "score": 10.1,
+   "price": 250.56,
+   "score": 10.3,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    245.24,
-    230.86,
-    216.47,
+    250.56,
+    242.24,
+    230.54,
     204.3
    ],
    "invalidation": 179.78,
    "reached": []
   },
+  "KEYS": {
+   "price": 299.89,
+   "score": 10.3,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    299.89,
+    287.88,
+    268.45,
+    237.01
+   ],
+   "invalidation": 208.57,
+   "reached": []
+  },
   "SMCI": {
-   "price": 23.78,
+   "price": 25.56,
    "score": 10.1,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    23.78,
+    25.56,
     21.65,
-    19.09,
-    14.41
+    16.68
    ],
-   "invalidation": 12.68,
+   "invalidation": 14.68,
    "reached": []
   },
-  "IFF": {
-   "price": 84.66,
+  "SW": {
+   "price": 41.21,
+   "score": 10.1,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    41.21,
+    38.61,
+    35.3
+   ],
+   "invalidation": 31.06,
+   "reached": []
+  },
+  "IVZ": {
+   "price": 29.39,
    "score": 10.0,
    "fin_score": null,
    "grade": null,
    "rung_prices": [
-    84.66,
-    82.04,
-    79.12,
-    75.1
+    29.39,
+    27.97,
+    25.7
    ],
-   "invalidation": 66.09,
+   "invalidation": 22.62,
+   "reached": []
+  },
+  "DVN": {
+   "price": 45.26,
+   "score": 10.0,
+   "fin_score": null,
+   "grade": null,
+   "rung_prices": [
+    45.26,
+    43.35,
+    39.99
+   ],
+   "invalidation": 35.19,
    "reached": []
   },
   "AKAM": {
-   "price": 94.1,
+   "price": 93.99,
    "score": 15.7,
-   "fin_score": 64.6,
+   "fin_score": 64.7,
    "grade": "C",
    "rung_prices": [
-    94.1,
-    84.1,
+    93.99,
+    84.05,
     77.84,
-    74.09
+    74.1
    ],
-   "invalidation": 65.2,
+   "invalidation": 65.21,
    "reached": []
   }
  },
- "updated": "2026-12-01T10:21:02"
+ "updated": "2026-12-02T17:11:20"
 }
