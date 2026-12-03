@@ -16,7 +16,7 @@
   "FCX": {
    "price": 52.88,
    "score": 12.2,
-   "fin_score": 87.9,
+   "fin_score": 87.7,
    "grade": "A",
    "rung_prices": [
     52.88,
@@ -29,7 +29,7 @@
   "TER": {
    "price": 244.7,
    "score": 17.0,
-   "fin_score": 87.0,
+   "fin_score": 86.8,
    "grade": "A",
    "rung_prices": [
     244.7,
@@ -42,7 +42,7 @@
   "APP": {
    "price": 423.91,
    "score": 12.4,
-   "fin_score": 81.4,
+   "fin_score": 81.8,
    "grade": "A",
    "rung_prices": [
     423.91,
@@ -56,7 +56,7 @@
   "GNRC": {
    "price": 230.9,
    "score": 11.5,
-   "fin_score": 78.6,
+   "fin_score": 78.4,
    "grade": "A",
    "rung_prices": [
     230.9,
@@ -70,7 +70,7 @@
   "TT": {
    "price": 424.51,
    "score": 14.2,
-   "fin_score": 73.5,
+   "fin_score": 73.3,
    "grade": "A",
    "rung_prices": [
     424.51,
@@ -98,7 +98,7 @@
   "META": {
    "price": 644.66,
    "score": 15.0,
-   "fin_score": 86.6,
+   "fin_score": 87.0,
    "grade": "B",
    "rung_prices": [
     644.66,
@@ -112,7 +112,7 @@
   "FTNT": {
    "price": 144.85,
    "score": 13.2,
-   "fin_score": 73.5,
+   "fin_score": 72.5,
    "grade": "B",
    "rung_prices": [
     144.85,
@@ -122,23 +122,10 @@
    "invalidation": 104.58,
    "reached": []
   },
-  "INTC": {
-   "price": 60.22,
-   "score": 16.6,
-   "fin_score": 70.9,
-   "grade": "B",
-   "rung_prices": [
-    60.22,
-    51.28,
-    40.29
-   ],
-   "invalidation": 35.46,
-   "reached": []
-  },
   "ZBRA": {
    "price": 333.26,
    "score": 12.3,
-   "fin_score": 70.1,
+   "fin_score": 70.3,
    "grade": "B",
    "rung_prices": [
     333.26,
@@ -147,6 +134,19 @@
     288.45
    ],
    "invalidation": 253.84,
+   "reached": []
+  },
+  "INTC": {
+   "price": 60.22,
+   "score": 16.6,
+   "fin_score": 70.1,
+   "grade": "B",
+   "rung_prices": [
+    60.22,
+    51.28,
+    40.29
+   ],
+   "invalidation": 35.46,
    "reached": []
   },
   "CAT": {
@@ -567,7 +567,7 @@
   "AKAM": {
    "price": 93.99,
    "score": 15.7,
-   "fin_score": 64.7,
+   "fin_score": 63.9,
    "grade": "C",
    "rung_prices": [
     93.99,
@@ -579,5 +579,5 @@
    "reached": []
   }
  },
- "updated": "2026-12-02T17:11:20"
+ "updated": "2026-12-03T21:16:57"
 }
